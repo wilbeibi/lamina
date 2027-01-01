@@ -12,7 +12,7 @@ description = "Publish long-form Markdown as a plain static site"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "markdown-it-py~=4.2",
+    "markdown-it-py~=4.4",
     "mdit-py-plugins~=0.6",
     "linkify-it-py~=2.2",
     "msgspec>=0.23.0",
